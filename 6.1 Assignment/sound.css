@@ -1,0 +1,64 @@
+/* Ely Knowles, CSC 102, Assignment 6.1, 23APR2026 */
+
+/* this controls color of webpage, aligns font, changes font color */
+body
+{
+    background-color: rgb(1, 132, 255);
+    color: whitesmoke;
+    text-align: center;
+}
+
+/* controls font of header */
+h1
+{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* formatts play button */
+#playBtn
+{
+    display: inline-block; /* allows button to be on same line as next button*/
+    margin: 0 auto; /*scales button*/
+    background-color: grey; /*dictates button background color*/
+    border: 2px solid black; /*adds solid black border 2 pixels wide */
+    border-radius: 10px; /*gives the button rounded corners*/
+    padding: 10px 20px; /*space around border*/
+    transition: 0.3s; /* smooth hover effect */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);  /*size and color of shadow effect*/
+}
+
+/* formatts the hover feature when user mouses over button */
+#playBtn:hover
+{
+    background-color: rgb(6, 75, 75); /*changes background color of button*/
+    color: whitesmoke; /*changes font color*/
+    transform: scale(1.05); /* slight 5% grow */
+}
+
+#stopBtn /*see #playBtn comments*/
+{
+    display: inline-block;
+    margin: 0 auto;
+    background-color: grey;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: 0.3s;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);    
+}
+
+#stopBtn:hover /*see #playBtn:hover comments*/
+{
+    background-color: rgb(6, 75, 75);
+    color: whitesmoke;
+    transform: scale(1.05);
+}
+
+/* this formatts the track of the volume slider. the slider itself is formatted via users browser */
+#volume
+{
+    width: 200px;
+    border: 2px solid black;
+    background-color: grey;
+    cursor: pointer;
+}
